@@ -158,3 +158,21 @@ Answer
 B.Tech Cyber Security Student
 
 GitHub: https://github.com/Amulyareddyy22
+
+## 📸 Screenshots
+
+### PDF Ingestion
+
+![PDF Ingestion](screenshots/ingest.png)
+
+---
+
+### Chatbot Response
+
+![Chatbot](screenshots/chat.png)
+
+---
+
+### Paper Summary
+
+![Summary](screenshots/summary.png)
